@@ -1,0 +1,32 @@
+{
+	"name": "Vinnytsia Space",
+	"siteUrl": "https://vue.vinnytsia.space",
+	"logo": "/logo.png",
+	"image": "/images/business-studio.webp",
+	"email": "",
+	"phone": "",
+	"address": "",
+	"localized": {
+		"ua": {
+			"title": "Розробка вебзастосунків і мобільних застосунків | Vinnytsia Space",
+			"description": "Vinnytsia Space: розробка вебзастосунків і мобільних застосунків, ІТ-освіта, стажування та цифрові рішення для бізнесу у Вінниці та за її межами.",
+			"locale": "uk_UA"
+		},
+		"en": {
+			"title": "Web and mobile app development | Vinnytsia Space",
+			"description": "Vinnytsia Space: web and mobile app development, technology education, internships, and digital solutions for businesses in Vinnytsia and beyond.",
+			"locale": "en_US"
+		}
+	},
+	"defaultSeo": {
+		"robots": "index, follow, max-image-preview:large",
+		"twitterCard": "summary_large_image"
+	},
+	"pageSeo": {},
+	"structuredData": {
+		"type": "Organization",
+		"addressLocality": "",
+		"addressCountry": "",
+		"sameAs": []
+	}
+}

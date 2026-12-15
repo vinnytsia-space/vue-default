@@ -1,0 +1,27 @@
+# Build output and caches
+/dist
+/projects/*/dist
+/coverage
+*.tsbuildinfo
+
+# Capacitor native projects are created by `npx cap add` in the business app, not in the template
+/android
+/ios
+
+# Dependencies
+/node_modules
+npm-debug.log
+
+# Editors and local tool settings
+.vscode/
+.idea/
+.claude/settings.local.json
+
+# Secrets never belong here
+.env
+.env.*
+*.pem
+
+# System files
+.DS_Store
+Thumbs.db
